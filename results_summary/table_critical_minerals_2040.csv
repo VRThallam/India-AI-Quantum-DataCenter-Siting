@@ -1,0 +1,4 @@
+scenario,IT_GW_2040,Copper_kt,Aluminum_kt,Silicon_kt,Lithium_kt,RareEarths_t,DC_Campus_km2,Solar_PV_km2,Quantum_He_kL_yr
+Low,8.57,30.0,15.4,1.54,1.71,154.0,0.69,369.4,9.0
+Baseline,20.94,73.3,37.7,3.77,4.19,377.0,1.68,903.1,32.0
+High_AI,54.7,191.5,98.5,9.85,10.94,985.0,4.38,2359.6,100.8
