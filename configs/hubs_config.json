@@ -1,0 +1,20 @@
+{
+  "study_id": "Paper6_India_AI_Quantum_DataCenter_Siting",
+  "target_journal": "Earth's Future",
+  "power_period": ["19810101", "20251231"],
+  "grace_file": "/Users/venu/Library/CloudStorage/GoogleDrive-venux4@gmail.com/My Drive/Publishing/Working/India-Water-Groundwater-Agriculture-JGR/data/processed/grace_india_rl063_2002_2026.nc",
+  "hubs": {
+    "Mumbai":        {"lat": 19.08, "lon": 72.88, "elev_m": 14,   "zone": "West_Coast",    "type": "Existing_Hyperscale", "seismic_zone": 3, "coastal": true},
+    "Chennai":       {"lat": 13.08, "lon": 80.27, "elev_m": 7,    "zone": "SE_Coast",      "type": "Existing_Hyperscale", "seismic_zone": 3, "coastal": true},
+    "Hyderabad":     {"lat": 17.39, "lon": 78.49, "elev_m": 542,  "zone": "Deccan",        "type": "Existing_Hyperscale", "seismic_zone": 2, "coastal": false},
+    "Bengaluru":     {"lat": 12.97, "lon": 77.59, "elev_m": 920,  "zone": "South_Plateau", "type": "Existing_Hyperscale", "seismic_zone": 2, "coastal": false},
+    "Delhi-NCR":     {"lat": 28.54, "lon": 77.39, "elev_m": 216,  "zone": "IGP_North",     "type": "Existing_Hyperscale", "seismic_zone": 4, "coastal": false},
+    "Pune":          {"lat": 18.52, "lon": 73.86, "elev_m": 560,  "zone": "West_Deccan",   "type": "Existing_Hyperscale", "seismic_zone": 3, "coastal": false},
+    "Kolkata":       {"lat": 22.57, "lon": 88.36, "elev_m": 9,    "zone": "East_Delta",    "type": "Existing_Hyperscale", "seismic_zone": 3, "coastal": true},
+    "Ahmedabad":     {"lat": 23.02, "lon": 72.57, "elev_m": 53,   "zone": "Arid_West",     "type": "Emerging_GIFT",       "seismic_zone": 3, "coastal": false},
+    "Visakhapatnam": {"lat": 17.69, "lon": 83.22, "elev_m": 45,   "zone": "East_Coast",    "type": "Emerging_Coastal",    "seismic_zone": 2, "coastal": true},
+    "Nagpur":        {"lat": 21.15, "lon": 79.09, "elev_m": 310,  "zone": "Central_Inland","type": "Emerging_Central",    "seismic_zone": 2, "coastal": false},
+    "Kochi":         {"lat": 9.93,  "lon": 76.27, "elev_m": 4,    "zone": "SW_Coast",      "type": "Emerging_Subsea",     "seismic_zone": 3, "coastal": true},
+    "Leh":           {"lat": 34.15, "lon": 77.58, "elev_m": 3500, "zone": "Himalayan_Cold","type": "Green_FreeCooling",   "seismic_zone": 4, "coastal": false}
+  }
+}

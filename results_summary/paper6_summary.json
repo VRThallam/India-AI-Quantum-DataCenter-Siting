@@ -1,0 +1,15 @@
+{
+  "n_hubs": 12,
+  "power_years": "1981-2025",
+  "pue_bau": 1.345,
+  "pue_opt": 1.264,
+  "wue_bau": 0.897,
+  "wue_opt": 0.646,
+  "top_ai_hub": "Leh",
+  "top_ai_score": 76.1,
+  "bottom_ai_hub": "Delhi-NCR",
+  "bottom_ai_score": 30.9,
+  "top_quantum_hub": "Bengaluru",
+  "india_2024_elec_TWh": 1774.3,
+  "india_2022_fw_stress_pct": 66.5
+}
